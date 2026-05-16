@@ -1,0 +1,20 @@
+{
+  "name": "base4096",
+  "version": "1.0.0",
+  "description": "Base4096 encoding using Chinese characters (2 chars = 3 bytes)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "gen-charset": "npx tsx scripts/gen-charset.ts",
+    "preview": "vite preview"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "tsx": "^4.19.0"
+  }
+}
